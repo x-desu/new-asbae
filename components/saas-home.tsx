@@ -19,7 +19,7 @@ function ProductBriefing() {
       </div>
       <BriefingGallery/>
       <div className={styles.details}>
-        <p>At Bapu Bhawan in Lucknow, our team had the honour of presenting the Vidhayak Connect brochure to the Hon’ble Shri Sunil Sharma and introducing the platform for MLA offices.</p>
+        <p>At Bapu Bhawan, Lucknow, our team had the honour of launching and briefing the Hon’ble Shri Sunil Kumar Sharma, Cabinet Minister for Electronics and Information Technology, Government of Uttar Pradesh, on Vidhayak Connect.</p>
         <div className={styles.actions}>
           <a href="https://vidhayakconnect.in/" target="_blank" rel="noopener noreferrer">
             Explore Vidhayak Connect <ArrowUpRight size={17} aria-hidden />
