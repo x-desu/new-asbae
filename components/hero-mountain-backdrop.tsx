@@ -22,5 +22,5 @@ export default function HeroMountainBackdrop() {
     window.addEventListener("blur",reset)
     return ()=>{window.removeEventListener("mousemove",move);window.removeEventListener("blur",reset)}
   },[reduced,targetX,targetY])
-  return <div className="hero-mountain-backdrop" aria-hidden><motion.div style={reduced?undefined:{x,y}}><Image src="/images/asbae-mountain-hero.webp" alt="" fill priority sizes="100vw"/></motion.div></div>
+  return <div className="hero-mountain-backdrop" aria-hidden><motion.div style={{x,y}}><Image src="/images/asbae-mountain-hero.webp" alt="" fill priority sizes="100vw"/></motion.div></div>
 }

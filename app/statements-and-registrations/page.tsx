@@ -1,3 +1,4 @@
+import Image from "next/image"
 import Link from "next/link"
 import { DocumentTabs } from "@/components/document-tabs"
 import InnerPage from "@/components/inner-page"
@@ -5,6 +6,14 @@ import { AI_SERVICE_DOCUMENTS } from "@/lib/ai-service-documents"
 import { COMPANY } from "@/lib/company"
 
 const CAPABILITY_DOCUMENTS = [
+  {
+    id: "vidhayak-connect",
+    tabLabel: "Case study",
+    title: "Vidhayak Connect",
+    description: "How MLA offices can scan petitions, route requests to departments and track cases through to resolution.",
+    src: "/documents/vidhayak-connect-case-study.pdf",
+    pageCount: 2,
+  },
   {
     id: "organizational",
     tabLabel: "Organizational",
@@ -36,12 +45,30 @@ export default function StatementsAndRegistrationsPage() {
     <InnerPage
       eyebrow="COMPANY DOCUMENTATION"
       title="Statements & registrations."
-      description="Find company registration details, capability statements, and AI service guides for partner and project reviews."
+      description="Find our Startup India certificate, company registration details, case study, capability statements and AI service guides."
     >
       <nav className="inner-container inner-section-nav" aria-label="Document sections">
-        <a href="#capability-documents">Capability documents</a>
+        <a href="#startup-india">Startup India</a>
+        <a href="#capability-documents">Capabilities & case study</a>
         <a href="#ai-service-documents">AI service documents</a>
       </nav>
+
+      <section id="startup-india" className="inner-container inner-section">
+        <div className="inner-registration">
+          <div>
+            <span className="saas-eyebrow">STARTUP INDIA</span>
+            <h2>DPIIT recognition</h2>
+            <p>The Department for Promotion of Industry and Internal Trade recognised {COMPANY.legalName} as a startup on 21 December 2026.</p>
+            <p>Certificate No. <strong>DIPP300061</strong></p>
+            <a className="mt-5 inline-block font-medium underline underline-offset-4" href="/documents/asbae-startup-india.pdf" target="_blank" rel="noopener noreferrer">
+              View certificate (PDF)
+            </a>
+          </div>
+          <a href="/documents/asbae-startup-india.pdf" target="_blank" rel="noopener noreferrer">
+            <Image src="/images/asbae-startup-india.png" alt="Open ASBAE’s DPIIT Certificate of Recognition" width={1011} height={715} sizes="(max-width: 768px) 90vw, 450px" className="mx-auto w-full max-w-md rounded-lg shadow-lg" />
+          </a>
+        </div>
+      </section>
 
       <section className="inner-container inner-section">
         <div className="inner-registration">
@@ -60,7 +87,7 @@ export default function StatementsAndRegistrationsPage() {
 
       <section id="capability-documents" className="inner-container inner-section inner-documents">
         <div className="inner-section-heading">
-          <h2>Capability documents</h2>
+          <h2>Capabilities & case study</h2>
         </div>
         <DocumentTabs documents={CAPABILITY_DOCUMENTS} label="Capability documents" />
       </section>

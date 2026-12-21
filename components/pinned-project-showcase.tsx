@@ -50,7 +50,7 @@ export default function PinnedProjectShowcase() {
     else window.scrollTo({top:destination,behavior:"smooth"})
   }
   return (
-    <section id="work" className="pinned-showcase" aria-label="Vidhayak Connect project showcase">
+    <section id="product-tour" className="pinned-showcase" aria-label="Vidhayak Connect project showcase">
       <div ref={track} className={`showcase-track ${reduced?"is-reduced":""}`}>
         <div ref={stage} className="showcase-sticky">
           <div className="showcase-caption"><div><span className="saas-eyebrow">ASBAE IN ACTION</span><h2><LinkPreview url="https://vidhayakconnect.in/" isStatic imageSrc="/images/vidhayak-connect-preview.jpg" width={320} height={200} className="showcase-project-link">Vidhayak Connect ↗</LinkPreview><span> / MLA office workspace</span></h2></div><Link href="/contact">Discuss a similar project <ArrowUpRight size={14} aria-hidden/></Link></div>

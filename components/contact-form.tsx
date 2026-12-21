@@ -151,17 +151,11 @@ export default function ContactForm() {
                         <SelectValue placeholder="Select a service" />
                     </SelectTrigger>
                     <SelectContent className="bg-popover border-border text-popover-foreground">
-                        <SelectItem value="documentation">Documentation Service</SelectItem>
+                        <SelectItem value="enterprise-platforms">Enterprise Platforms</SelectItem>
+                        <SelectItem value="documentation">Business & Technical Documentation</SelectItem>
                         <SelectItem value="governance">Unified Governance Solutions</SelectItem>
                         <SelectItem value="tender-documentation">Tender & RFP Documentation</SelectItem>
-                        <SelectItem value="technical-writing">Technical Writing & Case Studies</SelectItem>
-                        <SelectItem value="web-development">Web Development</SelectItem>
-                        <SelectItem value="mobile-apps">Mobile Applications</SelectItem>
-                        <SelectItem value="cloud-solutions">Cloud Solutions</SelectItem>
-                        <SelectItem value="database-management">Database Management</SelectItem>
-                        <SelectItem value="cybersecurity">Cybersecurity</SelectItem>
-                        <SelectItem value="it-consulting">IT Consulting</SelectItem>
-                        <SelectItem value="other">Other Inquiry</SelectItem>
+                        <SelectItem value="ai-services">AI as a Service</SelectItem>
                     </SelectContent>
                 </Select>
             </div>
