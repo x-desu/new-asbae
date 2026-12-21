@@ -7,14 +7,6 @@ import { COMPANY } from "@/lib/company"
 
 const CAPABILITY_DOCUMENTS = [
   {
-    id: "vidhayak-connect",
-    tabLabel: "Case study",
-    title: "Vidhayak Connect",
-    description: "How MLA offices can scan petitions, route requests to departments and track cases through to resolution.",
-    src: "/documents/vidhayak-connect-case-study.pdf",
-    pageCount: 2,
-  },
-  {
     id: "organizational",
     tabLabel: "Organizational",
     title: "Organizational capability statements",
@@ -45,11 +37,11 @@ export default function StatementsAndRegistrationsPage() {
     <InnerPage
       eyebrow="COMPANY DOCUMENTATION"
       title="Statements & registrations."
-      description="Find our Startup India certificate, company registration details, case study, capability statements and AI service guides."
+      description="Find our Startup India certificate, company registration details, capability statements and AI service guides."
     >
       <nav className="inner-container inner-section-nav" aria-label="Document sections">
         <a href="#startup-india">Startup India</a>
-        <a href="#capability-documents">Capabilities & case study</a>
+        <a href="#capability-documents">Capability documents</a>
         <a href="#ai-service-documents">AI service documents</a>
       </nav>
 
@@ -87,7 +79,7 @@ export default function StatementsAndRegistrationsPage() {
 
       <section id="capability-documents" className="inner-container inner-section inner-documents">
         <div className="inner-section-heading">
-          <h2>Capabilities & case study</h2>
+          <h2>Capability documents</h2>
         </div>
         <DocumentTabs documents={CAPABILITY_DOCUMENTS} label="Capability documents" />
       </section>

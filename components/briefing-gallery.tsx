@@ -2,18 +2,15 @@
 
 import Image from "next/image"
 import { useEffect, useRef, useState } from "react"
-import { ArrowLeft, ArrowRight, Pause, Play } from "lucide-react"
 import styles from "./product-briefing.module.css"
 
 const photos = [
   {
     src: "/images/vidhayak-connect-launch.jpg",
-    caption: "Brochure unveiling",
     alt: "Shri Sunil Sharma and the ASBAE team holding Vidhayak Connect brochures",
   },
   {
     src: "/images/vidhayak-connect-briefing.jpg",
-    caption: "Product briefing",
     alt: "The ASBAE team discussing Vidhayak Connect with Shri Sunil Sharma",
   },
 ]
@@ -57,28 +54,25 @@ export default function BriefingGallery() {
         if (event.key === "ArrowRight") move(1)
         if (event.key === "ArrowLeft") move(-1)
       }}>
-      <div className={styles.frame}
-        onMouseEnter={() => setHovered(true)}
-        onMouseLeave={() => setHovered(false)}
+      <button type="button" className={styles.frame}
+        aria-label={photos[index].alt + (playing ? ". Pause slideshow" : ". Play slideshow")}
+        aria-keyshortcuts="ArrowLeft ArrowRight"
+        onClick={() => setPlaying(value => !value)}
+        onPointerEnter={event => { if (event.pointerType === "mouse") setHovered(true) }}
+        onPointerLeave={() => setHovered(false)}
         onTouchStart={event => { touchStart.current = event.touches[0].clientX }}
         onTouchEnd={event => {
           const distance = touchStart.current - event.changedTouches[0].clientX
-          if (Math.abs(distance) > 50) move(Math.sign(distance))
+          if (Math.abs(distance) > 50) {
+            event.preventDefault()
+            move(Math.sign(distance))
+          }
         }}>
         {photos.map((photo, i) => (
           <Image key={photo.src} src={photo.src} alt={photo.alt} fill draggable={false}
             aria-hidden={i !== index} sizes="(max-width: 760px) 100vw, (max-width: 1220px) 52vw, 620px" />
         ))}
-      </div>
-      <div className={styles.controls}>
-        <small>0{index + 1} / 0{photos.length}</small>
-        <span aria-live={rotating ? "off" : "polite"}>{photos[index].caption}</span>
-        <button type="button" aria-label={playing ? "Pause slideshow" : "Play slideshow"} onClick={() => setPlaying(!playing)}>
-          {playing ? <Pause size={15}/> : <Play size={15}/>}
-        </button>
-        <button type="button" aria-label="Previous photograph" onClick={() => move(-1)}><ArrowLeft size={17}/></button>
-        <button type="button" aria-label="Next photograph" onClick={() => move(1)}><ArrowRight size={17}/></button>
-      </div>
+      </button>
     </div>
   )
 }

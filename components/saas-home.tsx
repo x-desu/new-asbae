@@ -20,10 +20,9 @@ function ProductBriefing() {
       <BriefingGallery/>
       <div className={styles.details}>
         <p>At Bapu Bhawan in Lucknow, our team presented the Vidhayak Connect brochure to Shri Sunil Sharma and introduced the platform for MLA offices.</p>
-        <p>Staff can scan a handwritten petition, route it to the right department and use a unique case ID to answer follow-up calls. A live dashboard shows pending requests, resolution rates and trends by ward.</p>
         <div className={styles.actions}>
-          <a href="/documents/vidhayak-connect-case-study.pdf" target="_blank" rel="noopener noreferrer">
-            Read case study (PDF) <ArrowUpRight size={17} aria-hidden />
+          <a href="https://vidhayakconnect.in/" target="_blank" rel="noopener noreferrer">
+            Explore Vidhayak Connect <ArrowUpRight size={17} aria-hidden />
           </a>
           <Link href="#product-tour">View walkthrough <ArrowDown size={16} aria-hidden /></Link>
         </div>

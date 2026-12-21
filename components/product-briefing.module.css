@@ -40,7 +40,6 @@
   text-wrap: pretty;
 }
 .details p:first-child { color: var(--site-text); }
-.details p + p { color: var(--site-muted); margin-top: 14px; }
 .photo {
   position: relative;
   grid-column: 2;
@@ -48,6 +47,8 @@
   align-self: center;
 }
 .frame {
+  display: block;
+  width: 100%;
   position: relative;
   aspect-ratio: 4 / 3;
   overflow: hidden;
@@ -64,32 +65,6 @@
 @media (prefers-reduced-motion: reduce) {
   .frame img { transition: none; }
 }
-.controls {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  margin-top: 14px;
-  font-size: 13px;
-  font-weight: 500;
-}
-.controls span { margin-right: auto; }
-.controls small {
-  font-size: 11px;
-  font-variant-numeric: tabular-nums;
-  color: var(--site-muted);
-  margin-right: 10px;
-}
-.controls button {
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  border: 1px solid var(--site-line);
-  background: var(--site-panel);
-  color: var(--site-text);
-}
-.controls button:hover { background: var(--site-selected); }
 .actions {
   display: flex;
   flex-wrap: wrap;
@@ -125,6 +100,5 @@
   .label { font-size: 10px; letter-spacing: .12em; }
   .photo { margin-bottom: 24px; }
   .frame { border-radius: 14px; }
-  .controls { font-size: 12px; margin-top: 10px; }
   .actions { margin-top: 20px; }
 }

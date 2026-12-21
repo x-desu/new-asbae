@@ -5,7 +5,7 @@ import { BarChart3, Building2, ChevronDown, FilePlus2, FolderOpen, Home, Inbox, 
 export const workspaceViews = [
   { id: "today", label: "Today", icon: Home, title: "Start with a clear picture.", description: "Urgent cases, citizen updates, and department follow-ups in one daily workspace." },
   { id: "intake", label: "Intake queue", icon: Inbox, title: "Turn incoming requests into action.", description: "Bring scans, messages, email, and voice into a structured review queue." },
-  { id: "cases", label: "Cases", icon: FolderOpen, title: "Keep every case moving.", description: "Follow ownership, department, priority, and the next action through to resolution." },
+  { id: "cases", label: "Cases", icon: FolderOpen, title: "Keep every case moving.", description: "Use a case ID to check the assigned department, priority and latest status." },
 ] as const
 
 const cases = [
