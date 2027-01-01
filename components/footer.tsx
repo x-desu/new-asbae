@@ -1,4 +1,5 @@
 "use client"
+import styles from "./atlas-link.module.css"
 import { WordmarkFooter } from "@/components/ui/wordmark-footer"
 import FooterPro from "@/components/ui/footer-pro"
 import { AsbaeLogoMark } from "@/components/asbae-logo"
@@ -12,13 +13,26 @@ function LinkedinIcon({className}:{className?:string}) {
 }
 export default function Footer() {
  return <div className="asbae-footer-pro">
+  <a className={styles.atlas} href="/atlas">
+   <svg aria-hidden="true" viewBox="0 0 104 80" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round">
+    <path d="M6 48 52 26 98 48 52 70Z" fill="#102639"/>
+    <path d="M6 39 52 17 98 39 52 61Z" fill="#134249"/>
+    <g>
+     <path d="M6 30 52 8 98 30 52 52Z" fill="#16635c"/>
+     <path d="m24 22 29 14 26-15M39 45l14-9m-8-24 11 5-12 6 15 8 11 1 8 7"/>
+     <circle cx="53" cy="36" r="3" fill="currentColor"/>
+    </g>
+   </svg>
+   <span><strong>Atlas</strong>Explore Lucknow in 3D, find hospitals and shops, and compare satellite imagery from 2019 and 2025.</span>
+   <b>Open map <span aria-hidden="true">↗</span></b>
+  </a>
   <FooterPro
    brandMark={<AsbaeLogoMark className="h-7 w-7" onLight={false}/>}
    brandName="ASBAE"
    description="Enterprise technology. Clear documentation. Better governance."
    brandDetails={<div className="asbae-footer-company"><p>GSTIN {COMPANY.gstin} · LLPIN {COMPANY.llpin}</p><details><summary>Lucknow office</summary><address>D-05, 1st Floor, 5/588 Vikas Khand, Gomti Nagar, Lucknow – 226010, Uttar Pradesh</address></details></div>}
    columns={[
-    {title:"Services",links:[{label:"Enterprise platforms",href:"/services#governance"},{label:"Documentation",href:"/services#documentation"},{label:"AI as a Service",href:"/services#ai-services"}]},
+    {title:"Services",links:[{label:"Atlas GIS demo",href:"/atlas"},{label:"Enterprise platforms",href:"/services#governance"},{label:"Documentation",href:"/services#documentation"},{label:"AI as a Service",href:"/services#ai-services"}]},
     {title:"Company",links:[{label:"About ASBAE",href:"/about"},{label:"Startup India recognition",href:"/statements-and-registrations#startup-india"},{label:"Statements & registrations",href:"/statements-and-registrations"}]},
     {title:"Contact",links:[{label:"info@asbaetech.in",href:"mailto:info@asbaetech.in"},{label:"+91 8922900541",href:"https://wa.me/918922900541"}]},
    ]}

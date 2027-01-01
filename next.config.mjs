@@ -5,6 +5,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  async redirects() {
+    return [{ source: "/atlas", destination: "https://sbtech-lucknow-atlas.web.app/", permanent: false }]
+  },
   reactStrictMode: false,
   outputFileTracingRoot: path.join(__dirname),
   eslint: {

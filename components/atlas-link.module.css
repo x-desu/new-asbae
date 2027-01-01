@@ -1,0 +1,24 @@
+a.atlas {
+  display:grid;grid-template-columns:104px 1fr auto;gap:24px;align-items:center;
+  margin:auto;max-width:1152px;padding:34px 24px;color:#bdcad9;text-decoration:none;
+  font-size:15px;line-height:1.55;border-bottom:1px solid #263345;position:relative;z-index:2
+}
+.atlas svg {color:#94e8d4;width:100%}
+.atlas strong {display:block;color:white;font-size:25px;line-height:1.25;margin-bottom:5px;letter-spacing:-.03em}
+.atlas b {display:inline-flex;align-items:center;gap:14px;justify-self:start;border:1px solid #567374;color:#bcfbee;border-radius:99px;padding:10px 18px;font-weight:600;white-space:nowrap}
+.atlas:focus-visible {outline:3px solid #94e8d4;outline-offset:-4px}
+.atlas:is(:hover,:focus-visible) b {background:#123c3d}
+@media(prefers-reduced-motion:no-preference) {
+  .atlas svg g,.atlas b span {transition:transform 240ms cubic-bezier(.2,.75,.3,1)}
+  .atlas:is(:hover,:focus-visible) svg g {transform:translateY(-6px)}
+  .atlas:is(:hover,:focus-visible) b span {transform:translate(2px,-2px)}
+}
+@media(max-width:740px) {
+  a.atlas {grid-template-columns:58px 1fr;gap:15px;align-items:start;padding:26px 18px;font-size:14px}
+  .atlas b {grid-column:2}
+}
+:global(.light) a.atlas {color:#44586d;border-color:#cbd6dc}
+:global(.light) .atlas strong {color:#142d43}
+:global(.light) .atlas b {color:#075b54;border-color:#588d85}
+:global(.light) .atlas:is(:hover,:focus-visible) b {background:#dbf2eb}
+:global(.light) .atlas:focus-visible {outline-color:#00675b}
