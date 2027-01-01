@@ -23,8 +23,8 @@ export default function Footer() {
      <circle cx="53" cy="36" r="3" fill="currentColor"/>
     </g>
    </svg>
-   <span><strong>Atlas</strong>Explore Lucknow in 3D, find hospitals and shops, and compare satellite imagery from 2019 and 2025.</span>
-   <b>Open map <span aria-hidden="true">↗</span></b>
+   <span><strong>Atlas</strong>Explore Lucknow in 2D and 3D, search hospitals and shops, and compare satellite imagery from 2019 and 2025. The public demonstration stays available without a staff login.</span>
+   <b>Open Atlas <span aria-hidden="true">↗</span></b>
   </a>
   <FooterPro
    brandMark={<AsbaeLogoMark className="h-7 w-7" onLight={false}/>}
